@@ -1,0 +1,28 @@
+STUDENT PERFORMANCE REPORT
+------------------------------------------------------------------------
+ID      Name        Age   Course          Mark    Grade   Status
+101     Aisha       19    AI              85      A       PASS
+102     Sara        20    Computing       72      B       PASS
+103     Omar        21    Data Science    45      F       FAIL
+104     Noor        19    AI              90      A       PASS
+105     Adam        22    Computing       56      D       PASS
+106     Maya        20    Data Science    68      C       PASS
+107     Ali         21    AI              38      F       FAIL
+108     Huda        19    Computing       77      B       PASS
+109     Zain        22    Data Science    62      C       PASS
+110     Lina        20    AI              95      A       PASS
+------------------------------------------------------------------------
+Average Mark: 68.8
+Total Students: 10
+Passed: 8
+Failed: 2
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

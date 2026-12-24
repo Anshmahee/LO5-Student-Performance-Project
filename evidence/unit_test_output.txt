@@ -1,0 +1,12 @@
+test_empty_student_list_does_not_divide_by_zero (test_student_app.TestCsvLoadingAndReport.test_empty_student_list_does_not_divide_by_zero) ... ok
+test_invalid_numeric_input_is_rejected (test_student_app.TestCsvLoadingAndReport.test_invalid_numeric_input_is_rejected) ... ok
+test_loads_valid_student_record (test_student_app.TestCsvLoadingAndReport.test_loads_valid_student_record) ... ok
+test_boundary_mark_of_50_is_a_pass (test_student_app.TestGradeAndStatus.test_boundary_mark_of_50_is_a_pass) ... ok
+test_invalid_mark_is_rejected (test_student_app.TestGradeAndStatus.test_invalid_mark_is_rejected) ... ok
+test_normal_mark_returns_expected_grade_and_status (test_student_app.TestGradeAndStatus.test_normal_mark_returns_expected_grade_and_status) ... ok
+test_zero_mark_is_fail (test_student_app.TestGradeAndStatus.test_zero_mark_is_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.006s
+
+OK

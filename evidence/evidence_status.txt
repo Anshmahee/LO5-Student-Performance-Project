@@ -1,0 +1,7 @@
+Local execution evidence:
+- Application executed successfully against the supplied student_data.csv.
+- Report summary: 10 students, average mark 68.8, 8 passed, 2 failed.
+- unittest: 7 tests ran and all passed.
+GitHub Actions evidence:
+- Workflow YAML is included.
+- A successful hosted workflow screenshot is not included because it must be captured from the user's GitHub repository after push.
